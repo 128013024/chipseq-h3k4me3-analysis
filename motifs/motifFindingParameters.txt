@@ -1,0 +1,1 @@
+cmd = peaks/macs2/H3K4me3_peaks.narrowPeak hg38 motifs -size 200 -p 2

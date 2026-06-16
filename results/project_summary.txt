@@ -1,0 +1,68 @@
+ChIP-seq Project Summary
+
+Dataset:
+
+* ChIP sample: SRR8925692 (H3K4me3)
+* Input control: SRR8925694
+* Genome: Human hg38
+
+Analysis Pipeline:
+
+1. FastQC quality control
+2. Bowtie2 alignment
+3. SAM to BAM conversion
+4. BAM sorting and indexing
+5. MACS2 peak calling
+6. BigWig generation
+7. IGV visualization
+8. Peak annotation using ChIPseeker
+9. GO enrichment analysis
+10. KEGG pathway analysis
+
+Results:
+
+* Total peaks identified: 39,178
+* Average peak width: 1313.62 bp
+
+Top GO Terms:
+
+* Ribonucleoprotein complex biogenesis
+* Mitotic cell cycle phase transition
+* Golgi vesicle transport
+* Regulation of autophagy
+* Macroautophagy
+* Regulation of DNA metabolic process
+
+Top KEGG Pathways:
+
+* Cell cycle
+* Endocytosis
+* Axon guidance
+* Salmonella infection
+* Cellular senescence
+* Lysosome biogenesis
+
+Conclusion:
+H3K4me3 peaks were enriched near genes involved in cell cycle regulation, transcriptional activity, autophagy, and DNA metabolic processes, consistent with the role of H3K4me3 as an active promoter-associated histone modification.
+Sample: SRR8925692
+Control: SRR8925694
+
+Total Peaks: 39178
+Average Peak Width: 1313.62 bp
+
+Top GO Terms:
+- Ribonucleoprotein biogenesis
+- Cell cycle transition
+- Autophagy
+
+Top KEGG Pathways:
+- Cell cycle
+- Endocytosis
+- Lysosome biogenesis
+
+Top Motifs:
+- IRF2
+- IRF1
+- ERG
+- FLI1
+- ETV2
